@@ -8,8 +8,8 @@ html {
   display:flex;
   align-items:center;
   gap:30px;
-  border:0px dashed red;
-  padding: 10px;
+          //border:2px dashed red;
+          //padding: 10px;
 }
 .menu{
   display:flex;
